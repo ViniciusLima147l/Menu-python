@@ -1,6 +1,6 @@
 # 📚 Sistema de Cadastro de Livros
 
-Um sistema simples em Python para gerenciamento de livros em uma livraria.  
+Um sistema em Python para gerenciamento de livros em uma livraria.  
 Ele permite **cadastrar, consultar e remover livros** utilizando um menu interativo no terminal.   
 Feito como trabalho para a faculdade Uninter
 
